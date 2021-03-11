@@ -1,1 +1,1 @@
-Houdoku wiki
+This wiki is for hosting some documentation articles about using Houdoku (usually linked-to from within the client). It may be replaced by a separate website in the future.
