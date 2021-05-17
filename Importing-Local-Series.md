@@ -1,6 +1,19 @@
-**This page is a guide for how importing currently works; however, it is not definitive for how importing _should_ work. See the [Planned Improvements](#Planned-Improvements).**
+**This page is a guide for how importing currently works; however, it is not definitive for how importing _should_ work. If you have suggestions, make a feature request.**
 
 ***
+
+## FAQ
+
+* What formats can I use to import?
+  * You can either import a directory (see [Recommended Structure](#Recommended-Structure)) or an archive file (ZIP/RAR/CBR/CBZ). Archive files follow the same pattern for their internal directory structure. EPUB is not supported, sorry.
+* Should I import as an archive or a regular directory?
+  * Archives are a bit slower to read from, so if you're on a *very* low-end system you should use regular directories. Otherwise either option is fine.
+* Does Houdoku make a copy of what I import?
+  * No, Houdoku simply saves the location of the directory/archive you provide and reads from it when necessary. If you move the series on your filesystem, you will need to remove/re-add it in Houdoku (editing the path is a potential future feature).
+* Can I update a series after I import it?
+  * Yes, as long as the path to the directory/archive you provided on import remains the same, you can edit it as much as you like (add/remove pages, rename chapters, etc.). These are updated when you refresh the series just like they would be for an external series. However, you cannot currently edit the series metadata after the initial import.
+* Do I need to import each series individually?
+  * Yes, sorry.
 
 ## How Importing Works
 
@@ -32,7 +45,3 @@ Manga Title
     - [Group] Manga Title v2 c4
     - [Group] Manga Title v2 c5
 ```
-
-## Planned Improvements
-
-[placeholder]
