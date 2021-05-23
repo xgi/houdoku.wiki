@@ -3,6 +3,7 @@
 ***
 
 When you download Houdoku and try to run the installer, you may get a warning saying "Windows protected your PC" that looks like this:
+
 ![windows_warning_screen](https://i.imgur.com/xCwPTN7.png)
 
 **This warning does not mean Windows detected malware in the application.** The reason this message appears is because the Houdoku release binaries are not cryptographically signed with a [Code Signing Certificate](https://www.digicert.com/signing/code-signing-certificates). These certificates are a way for application publishers to prove that they are the ones who created the binary. Even with a CSC, the message may still appear until enough users indicate that they trust the publisher.
