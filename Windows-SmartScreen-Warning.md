@@ -1,4 +1,4 @@
-(This page is specifically for Windows Defender SmartScreen, but similar warnings may appear on macOS)
+This page is specifically for Windows Defender SmartScreen, but similar warnings may appear on macOS.
 
 ***
 
